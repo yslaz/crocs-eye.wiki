@@ -1,6 +1,6 @@
 # Croc's Eye
 
-Croc's Eye is an innovative project that seeks to consolidate an exhaustive collection of post-quantum cryptography algorithms, implemented in various programming languages ​​and technologies. Our goal is to offer the community a comprehensive, rigorously tested and functional tool, that facilitates the development of advanced and secure solutions based on these algorithms.
+**Croc's** Eye is an innovative project that seeks to consolidate an exhaustive collection of post-quantum cryptography algorithms, implemented in various programming languages ​​and technologies. Our goal is to offer the community a comprehensive, rigorously tested and functional tool, that facilitates the development of advanced and secure solutions based on these algorithms.
 
 In a world where quantum computing is advancing rapidly, ensuring data security has become more crucial than ever. Post-quantum cryptography is on a mission to create algorithms capable of resisting the powerful attacks of future quantum computers. At Croc's Eye, we are committed to this mission, providing robust and optimized implementations of these algorithms.
 
